@@ -4,6 +4,14 @@ An opinionated, **UI-framework-agnostic Angular 22 template** combining clean mo
 
 > Built by unifying and modernizing the architecture of [`angular-structure`](https://github.com/edwinmambo/angular-structure) and the developer experience of `angular-eslint-prettier-starter` for Angular 22 / TypeScript 6 / Node 26.
 
+## Companion Starters
+
+| Role | Repository | Stack |
+| :--- | :--- | :--- |
+| **Web Frontend** *(this repo)* | [`edwinmambo/angular-starter`](https://github.com/edwinmambo/angular-starter) | Angular 22, Signals/Zoneless, Vitest, Yarn 4, SCSS, Stylelint, ESLint, Prettier, AI/MCP |
+| **Backend API** | [`edwinmambo/nestjs-starter`](https://github.com/edwinmambo/nestjs-starter) | NestJS 12, Prisma 7, Zod, Swagger (`/docs`), Vitest + SWC, Yarn 4, Docker, CI |
+| **Mobile App** | [`edwinmambo/flutter-starter`](https://github.com/edwinmambo/flutter-starter) | Flutter 3.50, `material_ui`, Riverpod 3, GoRouter, Dio + cache, Drift SQLite, Dart MCP |
+
 ---
 
 ## 1. Overview & Philosophy
